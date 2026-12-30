@@ -1,0 +1,13 @@
+{
+  "mood.fast_h": 6,
+  "mood.slow_d": 7,
+  "body.render_at": 55,
+  "body.fatigue_at": 60,
+  "bond.per_impact": 0.1,
+  "expect.roll_p": 0.15,
+  "model.name": "deepseek-v4.1-flash",
+  "model.temp": 0.7,
+  "model.max_tokens": 1200,
+  "model.max_tokens_think": 2000,
+  "model.max_tokens_note": 400
+}

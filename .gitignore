@@ -1,0 +1,6 @@
+settings.json
+state/
+memory/state/
+backup/
+__pycache__/
+*.pyc

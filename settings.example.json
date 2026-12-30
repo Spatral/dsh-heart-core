@@ -1,0 +1,15 @@
+{
+  "owner_qq": "",
+  "owner_cid": "",
+  "bot_aliases": [
+    "阿岚"
+  ],
+  "bot_aliases_soft": [],
+  "nickname_ignore": [],
+  "provider": "opencode",
+  "reasoning": "low",
+  "embed_url": "https://open.bigmodel.cn/api/paas/v4/embeddings",
+  "embed_model": "embedding-3",
+  "api_bases": {},
+  "persona_path": "personas/default.md"
+}

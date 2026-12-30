@@ -1,0 +1,7 @@
+[project]
+name = "heart-core"
+version = "0.1.0"
+description = "Standalone heart core: emotion, memory, two-channel decision, behavior intents"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
